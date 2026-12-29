@@ -27,3 +27,4 @@ Open the local address printed in the terminal. Scroll to explore the animation.
 - `src/lib/utils.ts` — class-name utility for shadcn-compatible components.
 
 Built with React, TypeScript, Vite, Tailwind CSS and GSAP. The profile image is stored at `public/pari.jpg`; replace it to use another image.
+# DA2
