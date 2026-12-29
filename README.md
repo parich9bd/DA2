@@ -1,6 +1,8 @@
 # DA2
 
-A personal landing page for [Pari](https://github.com/parich9bd), featuring a cinematic hero that unfolds as you scroll. The page includes a personal photo, a project showcase, and links to GitHub.
+![DA2 landing page preview](public/preview.jpg)
+
+A React demo of a cinematic, scroll-driven landing page, using the original designs.here example.
 
 ## Features
 
@@ -32,12 +34,12 @@ Open the local URL printed in your terminal, then scroll to explore the page.
 
 ## Customisation
 
-Edit `src/App.tsx` to change the name, text, badges, calls to action and GitHub links. The photo is stored at `public/pari.jpg`; replace that file or update the `AVATAR` path in `src/App.tsx` to use another image.
+Edit `src/App.tsx` to change the demo text, images, badges and links. The example uses an externally hosted designs.here image.
 
 ## Project structure
 
 ```text
-public/pari.jpg                       Personal photo
+public/preview.jpg                    Screenshot of the demo
 src/App.tsx                           Page content and hero configuration
 src/components/ui/cinematic-landing-hero.tsx
                                       Reusable animated hero component

@@ -500,8 +500,8 @@ const DEFAULT_BADGES: [HeroBadgeConfig, HeroBadgeConfig] = [
         <path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z" />
       </svg>
     ),
-    title: "Personal space",
-    subtitle: "Ideas and projects",
+    title: "1 Year Streak",
+    subtitle: "Milestone unlocked",
   },
   {
     icon: (
@@ -510,8 +510,8 @@ const DEFAULT_BADGES: [HeroBadgeConfig, HeroBadgeConfig] = [
         <path d="m9 12 2 2 4-4" />
       </svg>
     ),
-    title: "Featured project",
-    subtitle: "Explore the work",
+    title: "Sponsor Update",
+    subtitle: "Shared successfully",
   },
 ];
 
@@ -523,8 +523,8 @@ const DEFAULT_PHONE_FEATURES: [HeroPhoneFeatureConfig, HeroPhoneFeatureConfig] =
         <polyline points="8 6 2 12 8 18" />
       </svg>
     ),
-    title: "Projects",
-    subtitle: "Explore the work",
+    title: "Daily Check-in",
+    subtitle: "Streak verified",
     tag: "LIVE",
     accent: "blue",
   },
@@ -534,8 +534,8 @@ const DEFAULT_PHONE_FEATURES: [HeroPhoneFeatureConfig, HeroPhoneFeatureConfig] =
         <path d="M20 6 9 17l-5-5" />
       </svg>
     ),
-    title: "Ideas",
-    subtitle: "A personal space",
+    title: "Timeline Synced",
+    subtitle: "All logs backed up",
     tag: "OK",
     accent: "emerald",
   },
@@ -554,27 +554,27 @@ function findScrollContainer(el: HTMLElement | null): HTMLElement | Window {
 }
 
 export function CinematicHero({ 
-  brandName = "Pari",
+  brandName = "Sobers",
   brandClassName,
-  tagline1 = "Hello, I'm Pari.",
-  tagline2 = "Welcome to my space.",
-  cardHeading = "A space to create.",
-  cardDescription = "A personal corner for ideas, experiments and projects.",
+  tagline1 = "Track the journey,",
+  tagline2 = "not just the days.",
+  cardHeading = "Accountability, redefined.",
+  cardDescription = <><span className="text-white font-semibold">Sobers</span> empowers sponsors and sponsees in 12-step recovery programs with structured accountability, precise sobriety tracking, and beautiful visual timelines.</>,
   cardCoverImage,
   cardCoverAlt = "Preview",
   cardCoverHref,
   cardAspectRatio,
   dockCardAtEnd = false,
-  metricValue = 1,
-  metricLabel = "Featured project",
-  metricSublabel = "DA2 on GitHub",
-  ctaHeading = "Let's keep creating.",
-  ctaDescription = "Find this project and more on GitHub.",
+  metricValue = 365,
+  metricLabel = "Days Sober",
+  metricSublabel = "Timeline synced",
+  ctaHeading = "Start your recovery.",
+  ctaDescription = "Join thousands of others in the 12-step program and take control of your timeline today.",
   showDitherWave = false,
   ctaButtonsVariant = "modern",
   phoneEyebrow = "Today",
-  phoneTitle = "Pari",
-  phoneAvatar = "P",
+  phoneTitle = "Journey",
+  phoneAvatar = "JS",
   phonePreviewImage,
   phonePreviewAlt = "Preview",
   phonePreviewTag = "Featured",
@@ -1095,8 +1095,8 @@ export function CinematicHero({
                               <div className="flex items-center gap-2.5 min-w-0">
                                 <div className="dh-phone-swatch w-7 h-7 rounded-lg border border-white/25 shrink-0 shadow-[0_4px_12px_rgba(37,99,255,0.4)]" />
                                 <div className="min-w-0">
-                                  <p className="text-[10.5px] font-semibold text-white truncate leading-tight">DA2 on GitHub</p>
-                                  <p className="text-[8.5px] text-neutral-400 truncate mt-0.5">Explore the project</p>
+                                  <p className="text-[10.5px] font-semibold text-white truncate leading-tight">Dither &amp; UI Systems</p>
+                                  <p className="text-[8.5px] text-neutral-400 truncate mt-0.5">Copy-paste components</p>
                                 </div>
                               </div>
                               <svg className="w-3.5 h-3.5 text-white/45 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
